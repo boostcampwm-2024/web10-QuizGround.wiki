@@ -14,4 +14,4 @@
 ## 😵‍💫 문제 해결 과정
 
 ## 📄 공유할 문서
-- [github cli 를 이용한 백로그용 issue 생성하기] https://mini-96.tistory.com/725
+- [github cli 를 이용한 백로그용 issue 생성하기](https://mini-96.tistory.com/725)
