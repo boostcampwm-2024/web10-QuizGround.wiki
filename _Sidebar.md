@@ -5,6 +5,8 @@
 
 ## 👔 기획, 설계
 
+- [백로그](https://github.com/orgs/boostcampwm-2024/projects/18)
+
 ## 📅 데일리 스크럼
 
 ## ↩️ 회고
