@@ -12,10 +12,9 @@
 
 - [주간 계획서](https://s0n9.notion.site/e6cbdcd935e74e25b19b0b306b6a7d22?pvs=4)
 
-## ↩️ 팀 주간 회고
+## ↩️ 팀 회고
 
-- [팀 데일리 회고](https://s0n9.notion.site/e6fc70895b2a433db2b14a9d2faef5fe?pvs=4)
-- [1주차 회고](https://www.notion.so/s0n9/131c2492516b80b4aa6de2fc0f793571?p=7ab95517f961455884662c9b4380a173&pm=s)
+- [팀 데일리 및 주간 회고](https://s0n9.notion.site/e6fc70895b2a433db2b14a9d2faef5fe?pvs=4)
 
 ## 📂 개발 문서
 
