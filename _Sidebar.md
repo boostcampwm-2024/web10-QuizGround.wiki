@@ -12,7 +12,7 @@
 - [API 명세서](https://s0n9.notion.site/API-130c2492516b803182fdcd91c3baaa9a?pvs=4)
 - [기술 스택 선정](https://s0n9.notion.site/dccfb1c348504ef5b0c558242c339f33?pvs=4)
 - [ERD](https://s0n9.notion.site/4fdba257f67a4347b30aa94fb471a6e9?pvs=4)
-- [아키텍처](https://s0n9.notion.site/9bd67ac8c4ec4cb38f7ce12ee6cc5bc6?pvs=4)
+- [아키텍처](https://github.com/boostcampwm-2024/web10-QuizGround/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 ---
 
