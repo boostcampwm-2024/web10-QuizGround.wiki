@@ -9,7 +9,7 @@
 ## 📚 개발일지
 저희 팀은 매일 개발일지를 작성하며 개인의 지식이 팀의 지식이 되도록 노력하였습니다.
 
-### 백엔드 개발일지
+### <img src="https://i.ibb.co/pL8Ddpj/image.png" width=20> 백엔드 개발일지
 
 #### 게임 로직 & 소켓
 
@@ -53,7 +53,7 @@
 | 41 | 백엔드 성능 최적화 계획   | [보러가기](https://www.notion.so/s0n9/7dec035ba92b44498c71c6ee7b372d11?pvs=4)     |
 | 49 | 부하테스트를 통한 성능개선  | [보러가기](https://www.notion.so/s0n9/1b3254ba0155499ba472714e5cb017e8?pvs=4)     |
 
-### 프론트엔드 개발일지
+### <img src="https://i.ibb.co/31t2ky0/image.png" width=20> 프론트엔드 개발일지
 
 #### UI/UX
 
