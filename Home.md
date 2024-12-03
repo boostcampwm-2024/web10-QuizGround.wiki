@@ -125,35 +125,35 @@
 
 ### Common
 
-| 기술        | 핵심 선정 이유                    | 상세 내용                                                                               |
-|-----------|-----------------------------|-------------------------------------------------------------------------------------|
-| Socket.IO | • 실시간 양방향 통신<br>• 자동 재접속 기능 | [보러가기](https://www.notion.so/s0n9/Socket-io-b9c27d05cc7f49edaf15c8105cb057eb?pvs=4) |
+| 기술                                                                 | 핵심 선정 이유                    | 상세 내용        |
+|--------------------------------------------------------------------|-----------------------------|--------------|
+| <img src="https://socket.io/images/logo.svg" width="20"> Socket.IO | • 실시간 양방향 통신<br>• 자동 재접속 기능 | [보러가기](노션링크) |
 
 ### Frontend
 
-| 기술          | 핵심 선정 이유                    | 상세 내용                                                                                 |
-|-------------|-----------------------------|---------------------------------------------------------------------------------------|
-| React       | • 컴포넌트 기반 개발<br>• 풍부한 생태계   | [보러가기](https://www.notion.so/s0n9/React-00cb85de21694d398a6d65a27f2f9610?pvs=4)       |
-| Vite        | • 빠른 개발 환경<br>• 효율적인 빌드 시스템 | [보러가기](https://www.notion.so/s0n9/Vite-a88ad137db8944ed93c3cfa87c664a4d?pvs=4)        |
-| Zustand     | • 가벼운 상태관리<br>• 직관적인 API    | [보러가기](https://www.notion.so/s0n9/Zustand-9c049099398e46b7aa87979ee1979b70?pvs=4)     |
-| TailwindCSS | • 빠른 UI 개발<br>• 작은 번들 사이즈   | [보러가기](https://www.notion.so/s0n9/Tailwind-6dd9fccbff3945c2aa5bb7c4b782fd33?pvs=4)    |
-| MSW         | • 독립적인 개발 환경<br>• API 모킹    | [보러가기](https://www.notion.so/s0n9/msw-9145d2f734a54c40981e9e48bd5d07b5?pvs=4)         |
-| React Query | • 서버 상태 관리<br>• 효율적인 캐싱     | [보러가기](https://www.notion.so/s0n9/react-query-151c2492516b8003bdf7d62911646fa6?pvs=4) |
+| 기술                                                                                                                      | 핵심 선정 이유                    | 상세 내용        |
+|-------------------------------------------------------------------------------------------------------------------------|-----------------------------|--------------|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="20"> React                | • 컴포넌트 기반 개발<br>• 풍부한 생태계   | [보러가기](노션링크) |
+| <img src="https://vitejs.dev/logo.svg" width="20"> Vite                                                                 | • 빠른 개발 환경<br>• 효율적인 빌드 시스템 | [보러가기](노션링크) |
+| <img src="https://raw.githubusercontent.com/pmndrs/zustand/main/bear.jpg" width="20"> Zustand                           | • 가벼운 상태관리<br>• 직관적인 API    | [보러가기](노션링크) |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="20"> TailwindCSS | • 빠른 UI 개발<br>• 작은 번들 사이즈   | [보러가기](노션링크) |
+| <img src="https://mswjs.io/icon.svg" width="20"> MSW                                                                    | • 독립적인 개발 환경<br>• API 모킹    | [보러가기](노션링크) |
+| <img src="https://raw.githubusercontent.com/TanStack/query/main/media/logo.svg" width="20"> React Query                 | • 서버 상태 관리<br>• 효율적인 캐싱     | [보러가기](노션링크) |
 
 ### Backend
 
-| 기술     | 핵심 선정 이유                                 | 상세 내용                                                                             |
-|--------|------------------------------------------|-----------------------------------------------------------------------------------|
-| NestJS | • TypeScript 기반 서버 프레임워크<br>• 모듈화된 아키텍처  | [보러가기](https://www.notion.so/s0n9/Nest-js-5589dea76e5c4cc89a42f78040d17309?pvs=4) |
-| Redis  | • 실시간 게임 상태 관리<br>• Pub/Sub으로 200명 동시 접속 | [보러가기](https://www.notion.so/s0n9/Redis-f835b112bd3448948a776f07baf8e941?pvs=4)   |
-| MySQL  | • 영구 데이터 저장<br>• 트랜잭션 지원                 | [보러가기](https://www.notion.so/s0n9/MySQL-6a7f204dc24a4a0a934fa393229aa509?pvs=4)   |
+| 기술                                                                                                       | 핵심 선정 이유                                 | 상세 내용        |
+|----------------------------------------------------------------------------------------------------------|------------------------------------------|--------------|
+| <img src="https://nestjs.com/img/logo-small.svg" width="20"> NestJS                                      | • TypeScript 기반 서버 프레임워크<br>• 모듈화된 아키텍처  | [보러가기](노션링크) |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="20"> Redis | • 실시간 게임 상태 관리<br>• Pub/Sub으로 200명 동시 접속 | [보러가기](노션링크) |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="20"> MySQL | • 영구 데이터 저장<br>• 트랜잭션 지원                 | [보러가기](노션링크) |
 
 ### DevOps & Tools
 
-| 기술    | 핵심 선정 이유                       | 상세 내용                                                                           |
-|-------|--------------------------------|---------------------------------------------------------------------------------|
-| NCP   | • 안정적인 국내 서비스<br>• 비용 효율적인 인프라 | [보러가기](https://www.notion.so/s0n9/Naver-Cloud-Platform-11764743d3d440d0b819c38042f0a9d8?pvs=4)                                                                    |
-| Nginx | • 효율적인 로드밸런싱<br>• 정적 파일 최적화    | [보러가기](https://www.notion.so/s0n9/NginX-73ec34b93694427e8d888e52581ce454?pvs=4) |
+| 기술                                                                                                       | 핵심 선정 이유                       | 상세 내용        |
+|----------------------------------------------------------------------------------------------------------|--------------------------------|--------------|
+| <img src="https://www.ncloud.com/public/img/logo-m.png" width="20"> NCP                                  | • 안정적인 국내 서비스<br>• 비용 효율적인 인프라 | [보러가기](노션링크) |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="20"> Nginx | • 효율적인 로드밸런싱<br>• 정적 파일 최적화    | [보러가기](노션링크) |
 
 ---
 
