@@ -11,95 +11,115 @@
 ### 백엔드 개발일지
 
 #### 게임 로직 & 소켓
-| 날짜 | 제목 | 링크 |
-|------|------|------|
-| 1  | BE Socket.io 설정 및 게임 생성 | [보러가기](https://www.notion.so/s0n9/BE-Socket-io-445b9a32770549798bcabef3e1b3aa8f?pvs=4) |
-| 5  | 게임방 생성, 입장, 채팅 구현 | [보러가기](https://www.notion.so/s0n9/4d49152af73e43ef8b3629b149ea85f4?pvs=4) |
-| 19 | exitRoom 전송, host 전이 | [보러가기](https://www.notion.so/s0n9/exitRoom-host-13bc2492516b808cb13bf9529767d120?pvs=4) |
-| 25 | 게임방 옵션 설정부터 게임 진행 | [보러가기](https://www.notion.so/s0n9/13dc2492516b802fbff1d9d5534a2eb8?pvs=4) |
-| 35 | 서바이벌 모드 구현 | [보러가기](https://www.notion.so/s0n9/b1717e90741f459eb4c37592b85005e6?pvs=4) |
-| 40 | 재접속 구현 | [보러가기](https://www.notion.so/s0n9/149c2492516b800c8315cfc71fba8b64?pvs=4) |
+
+| 날짜 | 제목                      | 링크                                                                                      |
+|----|-------------------------|-----------------------------------------------------------------------------------------|
+| 1  | BE Socket.io 설정 및 게임 생성 | [보러가기](https://www.notion.so/s0n9/BE-Socket-io-445b9a32770549798bcabef3e1b3aa8f?pvs=4)  |
+| 5  | 게임방 생성, 입장, 채팅 구현       | [보러가기](https://www.notion.so/s0n9/4d49152af73e43ef8b3629b149ea85f4?pvs=4)               |
+| 19 | exitRoom 전송, host 전이    | [보러가기](https://www.notion.so/s0n9/exitRoom-host-13bc2492516b808cb13bf9529767d120?pvs=4) |
+| 25 | 게임방 옵션 설정부터 게임 진행       | [보러가기](https://www.notion.so/s0n9/13dc2492516b802fbff1d9d5534a2eb8?pvs=4)               |
+| 35 | 서바이벌 모드 구현              | [보러가기](https://www.notion.so/s0n9/b1717e90741f459eb4c37592b85005e6?pvs=4)               |
+| 40 | 재접속 구현                  | [보러가기](https://www.notion.so/s0n9/149c2492516b800c8315cfc71fba8b64?pvs=4)               |
 
 #### Redis & DB
-| 날짜 | 제목 | 링크 |
-|------|------|------|
-| 11 | MySQL 세팅 | [보러가기](https://www.notion.so/s0n9/MySQL-137c2492516b80d0b8c6ef23c60f30a3?pvs=4) |
-| 15 | Redis 자료구조 설계 | [보러가기](https://www.notion.so/s0n9/Redis-340cdc14d7a34608bccbe0718aa304d5?pvs=4) |
+
+| 날짜 | 제목                  | 링크                                                                              |
+|----|---------------------|---------------------------------------------------------------------------------|
+| 11 | MySQL 세팅            | [보러가기](https://www.notion.so/s0n9/MySQL-137c2492516b80d0b8c6ef23c60f30a3?pvs=4) |
+| 15 | Redis 자료구조 설계       | [보러가기](https://www.notion.so/s0n9/Redis-340cdc14d7a34608bccbe0718aa304d5?pvs=4) |
 | 20 | 기존 세션 로직 Redis로 바꾸기 | [보러가기](https://www.notion.so/s0n9/Redis-5895bd740f784efba285718648cf9f76?pvs=4) |
-| 31 | redis 예외처리, 퀴즈셋 연동 | [보러가기](https://www.notion.so/s0n9/redis-45494bc06b47418fa0861751a8d4a892?pvs=4) |
-| 38 | redis 방정리 구현 | [보러가기](https://www.notion.so/s0n9/redis-62dac92313544fa2919ae858cceb98ed?pvs=4) |
+| 31 | redis 예외처리, 퀴즈셋 연동  | [보러가기](https://www.notion.so/s0n9/redis-45494bc06b47418fa0861751a8d4a892?pvs=4) |
+| 38 | redis 방정리 구현        | [보러가기](https://www.notion.so/s0n9/redis-62dac92313544fa2919ae858cceb98ed?pvs=4) |
 
 #### 인프라 & 배포
-| 날짜 | 제목 | 링크 |
-|------|------|------|
-| 2  | 클라우드 환경 구축 | [보러가기](https://www.notion.so/s0n9/134c2492516b80fd841ac9cf7a181758?pvs=4) |
+
+| 날짜 | 제목                | 링크                                                                              |
+|----|-------------------|---------------------------------------------------------------------------------|
+| 2  | 클라우드 환경 구축        | [보러가기](https://www.notion.so/s0n9/134c2492516b80fd841ac9cf7a181758?pvs=4)       |
 | 3  | 자동배포 구현, nginx 설정 | [보러가기](https://www.notion.so/s0n9/nginx-54ecf246ded74011bc7d290c68ef8690?pvs=4) |
-| 14 | 클라우드 마이크로 서버 세팅 | [보러가기](https://www.notion.so/s0n9/9ef592ef9c034f1883f467914011346e?pvs=4) |
-| 22 | 모니터링 세팅 | [보러가기](https://www.notion.so/s0n9/eae887ac8c3849649ad9d0d1120130a5?pvs=4) |
-| 39 | 핀포인트 도입 | [보러가기](https://www.notion.so/s0n9/5a1e14f717e84d5a9957a261b5550eb6?pvs=4) |
+| 14 | 클라우드 마이크로 서버 세팅   | [보러가기](https://www.notion.so/s0n9/9ef592ef9c034f1883f467914011346e?pvs=4)       |
+| 22 | 모니터링 세팅           | [보러가기](https://www.notion.so/s0n9/eae887ac8c3849649ad9d0d1120130a5?pvs=4)       |
+| 39 | 핀포인트 도입           | [보러가기](https://www.notion.so/s0n9/5a1e14f717e84d5a9957a261b5550eb6?pvs=4)       |
 
 #### API & 성능 최적화
-| 날짜 | 제목 | 링크 |
-|------|------|------|
-| 17 | 퀴즈 API 개발 | [보러가기](https://www.notion.so/s0n9/API-53d4bb60e6af47f39b37d21f484591ec?pvs=4) |
+
+| 날짜 | 제목              | 링크                                                                            |
+|----|-----------------|-------------------------------------------------------------------------------|
+| 17 | 퀴즈 API 개발       | [보러가기](https://www.notion.so/s0n9/API-53d4bb60e6af47f39b37d21f484591ec?pvs=4) |
 | 27 | 퀴즈셋 관련 API 리팩토링 | [보러가기](https://www.notion.so/s0n9/API-35c3582ab9914b39810ab73eeabd875f?pvs=4) |
-| 32 | 커서 페이징으로 변경 | [보러가기](https://www.notion.so/s0n9/cd0d016dc67d44579b53f5d121ece7a2?pvs=4) |
-| 36 | 멀티 프로세스 버그 수정 | [보러가기](https://www.notion.so/s0n9/fix-3716a919cc2548e2aa763425af2feef8?pvs=4) |
-| 41 | 백엔드 성능 최적화 계획 | [보러가기](https://www.notion.so/s0n9/7dec035ba92b44498c71c6ee7b372d11?pvs=4) |
-| 49 | 부하테스트를 통한 성능개선 | [보러가기](https://www.notion.so/s0n9/1b3254ba0155499ba472714e5cb017e8?pvs=4) |
+| 32 | 커서 페이징으로 변경     | [보러가기](https://www.notion.so/s0n9/cd0d016dc67d44579b53f5d121ece7a2?pvs=4)     |
+| 36 | 멀티 프로세스 버그 수정   | [보러가기](https://www.notion.so/s0n9/fix-3716a919cc2548e2aa763425af2feef8?pvs=4) |
+| 41 | 백엔드 성능 최적화 계획   | [보러가기](https://www.notion.so/s0n9/7dec035ba92b44498c71c6ee7b372d11?pvs=4)     |
+| 49 | 부하테스트를 통한 성능개선  | [보러가기](https://www.notion.so/s0n9/1b3254ba0155499ba472714e5cb017e8?pvs=4)     |
 
 ### 프론트엔드 개발일지
 
+#### UI/UX
+
+| 날짜 | 제목           | 링크                                                                           |
+|----|--------------|------------------------------------------------------------------------------|
+| 2  | 메인 페이지 개발    | [보러가기](https://www.notion.so/s0n9/b52d0b5e167f4fc8bd23e0e51665814f?pvs=4)    |
+| 6  | 게임 대기방 레이아웃  | [보러가기](https://www.notion.so/s0n9/aa6d88a549294e699fc65645184adcf5?pvs=4)    |
+| 21 | 게임 진행방 관련 UI | [보러가기](https://www.notion.so/s0n9/UI-88bc496f39ba4c7b9558e56aa541c685?pvs=4) |
+| 33 | 로그인/회원가입 페이지 | [보러가기](https://www.notion.so/s0n9/da8aef0de0114ba9bd5d3afd0d04b067?pvs=4)    |
+| 45 | 전체 디자인 작업    | [보러가기](https://www.notion.so/s0n9/d4c61c639d654cdaa358abc1af8f09b9?pvs=4)    |
+| 46 | 채팅스크롤 스로틀링   | [보러가기](https://www.notion.so/s0n9/facd5bfec52043129977921bf6d8bc9b?pvs=4)    |
+
 #### 성능 최적화
-| 날짜 | 제목 | 링크 |
-|------|------|------|
+
+| 날짜 | 제목              | 링크                                                                                    |
+|----|-----------------|---------------------------------------------------------------------------------------|
 | 47 | playerStore 최적화 | [보러가기](https://www.notion.so/s0n9/playerStore-87e421da48784a24912c62f520572047?pvs=4) |
-| 48 | 채팅 리렌더링 최적화 | [보러가기](https://www.notion.so/s0n9/80f519fe02d347518cfa715a2ac9a02e?pvs=4) |
+| 48 | 채팅 리렌더링 최적화     | [보러가기](https://www.notion.so/s0n9/80f519fe02d347518cfa715a2ac9a02e?pvs=4)             |
 
 #### 게임 로직 & 실시간 통신
-| 날짜 | 제목 | 링크 |
-|------|------|------|
-| 7  | 게임 상태 관리 구현 | [보러가기](https://www.notion.so/s0n9/socket-5f5b83e620fa4cab9239cd6fd65a2126?pvs=4) |
-| 9  | 캐릭터 렌더링 | [보러가기](https://www.notion.so/s0n9/io-zustand-294bf9d66b1d4758a10e17b0ab1b6192?pvs=4) |
-| 13 | 채팅 기능 개선 | [보러가기](https://www.notion.so/s0n9/eb16503a39f44a35b9e268c8fdc882c6?pvs=4) |
-| 30 | 서버-클라이언트 시간 동기화 | [보러가기](https://www.notion.so/s0n9/868b4ad23e664b70afd71c0635d09f62?pvs=4) |
+
+| 날짜 | 제목              | 링크                                                                                   |
+|----|-----------------|--------------------------------------------------------------------------------------|
+| 7  | 게임 상태 관리 구현     | [보러가기](https://www.notion.so/s0n9/socket-5f5b83e620fa4cab9239cd6fd65a2126?pvs=4)     |
+| 9  | 캐릭터 렌더링         | [보러가기](https://www.notion.so/s0n9/io-zustand-294bf9d66b1d4758a10e17b0ab1b6192?pvs=4) |
+| 13 | 채팅 기능 개선        | [보러가기](https://www.notion.so/s0n9/eb16503a39f44a35b9e268c8fdc882c6?pvs=4)            |
+| 30 | 서버-클라이언트 시간 동기화 | [보러가기](https://www.notion.so/s0n9/868b4ad23e664b70afd71c0635d09f62?pvs=4)            |
 
 #### 테스트 & 최적화
-| 날짜 | 제목 | 링크 |
-|------|------|------|
-| 26 | 소켓 모킹 테스트 | [보러가기](https://www.notion.so/s0n9/ebb056e29db04f499fbeb14eb1a91fea?pvs=4) |
-| 29 | 무한 QA 테스트 | [보러가기](https://www.notion.so/s0n9/QA-bf4aa60814f248788fa1b53d6700f2fb?pvs=4) |
-| 37 | 프론트엔드 폴더 구조 개선 | [보러가기](https://www.notion.so/s0n9/569bd011dad84f03979c109f41bf5437?pvs=4) |
-| 42 | 최종 성능 테스트 | [보러가기](링크) |
 
-#### UI/UX
-| 날짜 | 제목 | 링크 |
-|------|------|------|
-| 2  | 메인 페이지 개발 | [보러가기](https://www.notion.so/s0n9/b52d0b5e167f4fc8bd23e0e51665814f?pvs=4) |
-| 6  | 게임 대기방 레이아웃 | [보러가기](https://www.notion.so/s0n9/aa6d88a549294e699fc65645184adcf5?pvs=4) |
-| 21 | 게임 진행방 관련 UI | [보러가기](https://www.notion.so/s0n9/UI-88bc496f39ba4c7b9558e56aa541c685?pvs=4) |
-| 33 | 로그인/회원가입 페이지 | [보러가기](https://www.notion.so/s0n9/da8aef0de0114ba9bd5d3afd0d04b067?pvs=4) |
-| 45 | 전체 디자인 작업 | [보러가기](https://www.notion.so/s0n9/d4c61c639d654cdaa358abc1af8f09b9?pvs=4) |
-| 46 | 채팅스크롤 스로틀링 | [보러가기](https://www.notion.so/s0n9/facd5bfec52043129977921bf6d8bc9b?pvs=4) |
-
+| 날짜 | 제목             | 링크                                                                           |
+|----|----------------|------------------------------------------------------------------------------|
+| 26 | 소켓 모킹 테스트      | [보러가기](https://www.notion.so/s0n9/ebb056e29db04f499fbeb14eb1a91fea?pvs=4)    |
+| 29 | 무한 QA 테스트      | [보러가기](https://www.notion.so/s0n9/QA-bf4aa60814f248788fa1b53d6700f2fb?pvs=4) |
+| 37 | 프론트엔드 폴더 구조 개선 | [보러가기](https://www.notion.so/s0n9/569bd011dad84f03979c109f41bf5437?pvs=4)    | |
 
 ## 👥 팀 문화
 
 ### 협업 방식
 
-- **데일리 스크럼**: 매일 오전 10시, 진행 상황과 블로커 공유
-- **페어 프로그래밍**: 복잡한 로직은 페어로 작업하여 코드 품질 향상
-- **코드 리뷰**: PR 전 최소 2명의 리뷰 필수
-- **기술 공유**: 주 1회 팀 내 기술 공유 세션 진행
+- **데일리 스크럼**: 매일 오전 10시, 스트레칭 , tmi 진행, 할일 분배
+- **페어 프로그래밍**: 복잡한 로직은 페어로 작업하여 git conflict 최소화
+- **게더 타운**: 실제 사무실에 있는느낌을 주고, 필요한 부분에서 바로바로 소통진행, 재택근무 단점 최소화
+- **코드 리뷰**: PR 전 최소 3명의 리뷰 필수
+- **기술 공유**: 주 1회 팀 내 기술 문서 작성 및 리뷰 진행
 
 ### 팀원 소개
 
 #### 김상혁 (BE)
 
-- "문제의 본질을 파악하고 근본적인 해결책을 찾으려 노력합니다."
-- 주요 기여: Redis 아키텍처 설계, 성능 최적화
+- "시스템의 근본적인 문제를 해결하는 것이 임시방편보다 중요합니다"
 
-(다른 팀원들도 같은 형식으로 추가)
+#### 송건석 (BE)
+
+- "사용자 경험을 위해서는 안정성이 무엇보다 중요합니다"
+
+#### 유동훈 (BE)
+
+- "문서화와 테스트는 개발의 시작이자 끝입니다"
+
+#### 김준기 (FE)
+
+- "사용자 관점에서 생각하고 디테일에 집중합니다"
+
+#### 박준우 (FE)
+
+- "좋은 코드는 팀원 모두가 이해할 수 있는 코드입니다"
 
 ## 🛠 기술 스택 선정 이유
 
@@ -113,12 +133,10 @@
 - **Redis**
     - 실시간 게임 상태 관리에 최적화된 인메모리 DB
     - Pub/Sub 기능으로 실시간 이벤트 처리
-    - 클러스터 모드로 확장성 확보
 
 (다른 기술 스택도 같은 형식으로 추가)
 
 ---
-마크다운 파일로 작성되어 있으며, 깔끔하고 체계적인 구조를 가지고 있습니다. 각 항목은 필요에 따라 확장 가능하며, 실제 내용은 노션 링크로 연결됩니다.
 
 ## 🤗 시크릿주주 팀 소개
 
