@@ -142,12 +142,12 @@
 
 ### Backend
 
-| 기술                                                                                                             | 핵심 선정 이유                             | 상세 내용                                                                             |
-|----------------------------------------------------------------------------------------------------------------|--------------------------------------|-----------------------------------------------------------------------------------|
+| 기술                                                                                                             | 핵심 선정 이유                           | 상세 내용                                                                             |
+|----------------------------------------------------------------------------------------------------------------|------------------------------------|-----------------------------------------------------------------------------------|
 | <img src="https://nestjs.com/img/logo-small.svg" width="20"> NestJS                                            | • 공통 개발환경에서 비슷한 코드생산 <br>• 모듈화된 아키텍처 | [보러가기](https://www.notion.so/s0n9/Nest-js-5589dea76e5c4cc89a42f78040d17309?pvs=4) |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="20"> Redis       | • 다중 was 동기화 용도 <br>• 게임 서비스에서 빠른응답  | [보러가기](https://www.notion.so/s0n9/Redis-f835b112bd3448948a776f07baf8e941?pvs=4)   |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="20"> MySQL       | • MySQL 사용경험 존재 <br>• 6주라는 짧은 개발기간   | [보러가기](https://www.notion.so/s0n9/MySQL-6a7f204dc24a4a0a934fa393229aa509?pvs=4)   |
-| <img src="https://raw.githubusercontent.com/typeorm/typeorm/master/resources/logo_big.png" width="20"> TypeORM | • NestJS와 높은 호환성 <br>• 사용 경험 존재      | [보러가기](https://www.notion.so/s0n9/TypeORM-151c2492516b800b9703f8d6cfbfceda?pvs=4) |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="20"> Redis       | • 다중 was 동기화 용도 <br>• 게임 서비스에서 빠른응답 | [보러가기](https://www.notion.so/s0n9/Redis-f835b112bd3448948a776f07baf8e941?pvs=4)   |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="20"> MySQL       | • 사용경험 존재 <br>• 6주라는 짧은 개발기간 | [보러가기](https://www.notion.so/s0n9/MySQL-6a7f204dc24a4a0a934fa393229aa509?pvs=4)   |
+| <img src="https://raw.githubusercontent.com/typeorm/typeorm/master/resources/logo_big.png" width="20"> TypeORM | • 사용 경험 존재 <br>• NestJS와 높은 호환성    | [보러가기](https://www.notion.so/s0n9/TypeORM-151c2492516b800b9703f8d6cfbfceda?pvs=4) |
 
 ### DevOps & Tools
 
