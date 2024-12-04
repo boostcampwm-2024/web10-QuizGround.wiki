@@ -84,35 +84,35 @@
 | 날짜 | 제목           | 링크                                                                           |
 |----|--------------|------------------------------------------------------------------------------|
 | 24. 11. 4. | 메인 페이지 개발    | [보러가기](https://www.notion.so/s0n9/b52d0b5e167f4fc8bd23e0e51665814f?pvs=4)    |
-| 6  | 게임 대기방 레이아웃  | [보러가기](https://www.notion.so/s0n9/aa6d88a549294e699fc65645184adcf5?pvs=4)    |
-| 21 | 게임 진행방 관련 UI | [보러가기](https://www.notion.so/s0n9/UI-88bc496f39ba4c7b9558e56aa541c685?pvs=4) |
-| 33 | 로그인/회원가입 페이지 | [보러가기](https://www.notion.so/s0n9/da8aef0de0114ba9bd5d3afd0d04b067?pvs=4)    |
-| 45 | 전체 디자인 작업    | [보러가기](https://www.notion.so/s0n9/d4c61c639d654cdaa358abc1af8f09b9?pvs=4)    |
-| 46 | 채팅스크롤 스로틀링   | [보러가기](https://www.notion.so/s0n9/facd5bfec52043129977921bf6d8bc9b?pvs=4)    |
+| 24. 11. 5.  | 게임 대기방 레이아웃  | [보러가기](https://www.notion.so/s0n9/aa6d88a549294e699fc65645184adcf5?pvs=4)    |
+| 24. 11. 12. | 게임 진행방 관련 UI | [보러가기](https://www.notion.so/s0n9/UI-88bc496f39ba4c7b9558e56aa541c685?pvs=4) |
+| 24. 11. 19. | 로그인/회원가입 페이지 | [보러가기](https://www.notion.so/s0n9/da8aef0de0114ba9bd5d3afd0d04b067?pvs=4)    |
+| 24. 11. 26. | 채팅스크롤 스로틀링   | [보러가기](https://www.notion.so/s0n9/facd5bfec52043129977921bf6d8bc9b?pvs=4)    |
+| 24. 11. 27. | 전체 디자인 작업    | [보러가기](https://www.notion.so/s0n9/d4c61c639d654cdaa358abc1af8f09b9?pvs=4)    |
 
 #### 성능 최적화
 
 | 날짜 | 제목              | 링크                                                                                    |
 |----|-----------------|---------------------------------------------------------------------------------------|
-| 47 | playerStore 최적화 | [보러가기](https://www.notion.so/s0n9/playerStore-87e421da48784a24912c62f520572047?pvs=4) |
-| 48 | 채팅 리렌더링 최적화     | [보러가기](https://www.notion.so/s0n9/80f519fe02d347518cfa715a2ac9a02e?pvs=4)             |
+| 24. 11. 26. | playerStore 최적화 | [보러가기](https://www.notion.so/s0n9/playerStore-87e421da48784a24912c62f520572047?pvs=4) |
+| 24. 11. 26. | 채팅 리렌더링 최적화     | [보러가기](https://www.notion.so/s0n9/80f519fe02d347518cfa715a2ac9a02e?pvs=4)             |
 
 #### 게임 로직 & 실시간 통신
 
 | 날짜 | 제목              | 링크                                                                                   |
 |----|-----------------|--------------------------------------------------------------------------------------|
-| 7  | 게임 상태 관리 구현     | [보러가기](https://www.notion.so/s0n9/socket-5f5b83e620fa4cab9239cd6fd65a2126?pvs=4)     |
-| 9  | 캐릭터 렌더링         | [보러가기](https://www.notion.so/s0n9/io-zustand-294bf9d66b1d4758a10e17b0ab1b6192?pvs=4) |
-| 13 | 채팅 기능 개선        | [보러가기](https://www.notion.so/s0n9/eb16503a39f44a35b9e268c8fdc882c6?pvs=4)            |
-| 30 | 서버-클라이언트 시간 동기화 | [보러가기](https://www.notion.so/s0n9/868b4ad23e664b70afd71c0635d09f62?pvs=4)            |
+| 24. 11. 6.  | 게임 상태 관리 구현     | [보러가기](https://www.notion.so/s0n9/socket-5f5b83e620fa4cab9239cd6fd65a2126?pvs=4)     |
+| 24. 11. 6. | 캐릭터 렌더링         | [보러가기](https://www.notion.so/s0n9/io-zustand-294bf9d66b1d4758a10e17b0ab1b6192?pvs=4) |
+| 24. 11. 7. | 채팅 기능 개선        | [보러가기](https://www.notion.so/s0n9/eb16503a39f44a35b9e268c8fdc882c6?pvs=4)            |
+| 24. 11. 18. | 서버-클라이언트 시간 동기화 | [보러가기](https://www.notion.so/s0n9/868b4ad23e664b70afd71c0635d09f62?pvs=4)            |
 
 #### 테스트 & 최적화
 
 | 날짜 | 제목             | 링크                                                                           |
 |----|----------------|------------------------------------------------------------------------------|
-| 26 | 소켓 모킹 테스트      | [보러가기](https://www.notion.so/s0n9/ebb056e29db04f499fbeb14eb1a91fea?pvs=4)    |
-| 29 | 무한 QA 테스트      | [보러가기](https://www.notion.so/s0n9/QA-bf4aa60814f248788fa1b53d6700f2fb?pvs=4) |
-| 37 | 프론트엔드 폴더 구조 개선 | [보러가기](https://www.notion.so/s0n9/569bd011dad84f03979c109f41bf5437?pvs=4)    | |
+| 24. 11. 13. | 소켓 모킹 테스트      | [보러가기](https://www.notion.so/s0n9/ebb056e29db04f499fbeb14eb1a91fea?pvs=4)    |
+| 24. 11. 14. | 무한 QA 테스트      | [보러가기](https://www.notion.so/s0n9/QA-bf4aa60814f248788fa1b53d6700f2fb?pvs=4) |
+| 24. 11. 25. | 프론트엔드 폴더 구조 개선 | [보러가기](https://www.notion.so/s0n9/569bd011dad84f03979c109f41bf5437?pvs=4)    | |
 
 <br>
 
