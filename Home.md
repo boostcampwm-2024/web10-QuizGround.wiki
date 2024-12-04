@@ -30,8 +30,9 @@
 
 | 날짜 | 제목                      | 링크                                                                                      |
 |----|-------------------------|-----------------------------------------------------------------------------------------|
-| 24. 11. 04.  | Nest에서 Socket.io 설정하기 | [보러가기](https://www.notion.so/s0n9/BE-Socket-io-445b9a32770549798bcabef3e1b3aa8f?pvs=4)  |
-| 5  | 게임방 생성, 입장, 채팅 구현       | [보러가기](https://www.notion.so/s0n9/4d49152af73e43ef8b3629b149ea85f4?pvs=4)               |
+| 24. 11. 4. | Nest에서 Socket.io 설정하기 | [보러가기](https://www.notion.so/s0n9/BE-Socket-io-445b9a32770549798bcabef3e1b3aa8f?pvs=4)  |
+| 24. 11. 5. | 게임방 생성, 입장, 채팅 구현       | [보러가기](https://www.notion.so/s0n9/4d49152af73e43ef8b3629b149ea85f4?pvs=4)               |
+| 24. 11. 6. | 다중 서버 관련 게임방 진행 논의    | [보러가기](https://s0n9.notion.site/24f22bf51ee544119269be8d5e1e4003?pvs=4) |
 | 19 | exitRoom 전송, host 전이    | [보러가기](https://www.notion.so/s0n9/exitRoom-host-13bc2492516b808cb13bf9529767d120?pvs=4) |
 | 25 | 게임방 옵션 설정부터 게임 진행       | [보러가기](https://www.notion.so/s0n9/13dc2492516b802fbff1d9d5534a2eb8?pvs=4)               |
 | 35 | 서바이벌 모드 구현              | [보러가기](https://www.notion.so/s0n9/b1717e90741f459eb4c37592b85005e6?pvs=4)               |
@@ -42,8 +43,9 @@
 | 날짜 | 제목                  | 링크                                                                              |
 |----|---------------------|---------------------------------------------------------------------------------|
 | 11 | MySQL 세팅            | [보러가기](https://www.notion.so/s0n9/MySQL-137c2492516b80d0b8c6ef23c60f30a3?pvs=4) |
-| 15 | Redis 자료구조 설계       | [보러가기](https://www.notion.so/s0n9/Redis-340cdc14d7a34608bccbe0718aa304d5?pvs=4) |
-| 20 | 기존 세션 로직 Redis로 바꾸기 | [보러가기](https://www.notion.so/s0n9/Redis-5895bd740f784efba285718648cf9f76?pvs=4) |
+| 24. 11. 7. | 퀴즈셋을 위한 ERD, API 명세 만들기            | [보러가기](https://s0n9.notion.site/ERD-API-649390a849f74008ae383826c4304dc5?pvs=4) |
+| 24. 11. 11. | Redis 자료구조 설계       | [보러가기](https://www.notion.so/s0n9/Redis-340cdc14d7a34608bccbe0718aa304d5?pvs=4) |
+| 24. 11. 12. | 기존 세션 로직 Redis로 바꾸기 | [보러가기](https://www.notion.so/s0n9/Redis-5895bd740f784efba285718648cf9f76?pvs=4) |
 | 31 | redis 예외처리, 퀴즈셋 연동  | [보러가기](https://www.notion.so/s0n9/redis-45494bc06b47418fa0861751a8d4a892?pvs=4) |
 | 38 | redis 방정리 구현        | [보러가기](https://www.notion.so/s0n9/redis-62dac92313544fa2919ae858cceb98ed?pvs=4) |
 
@@ -53,7 +55,9 @@
 |----|-------------------|---------------------------------------------------------------------------------|
 | 2  | 클라우드 환경 구축        | [보러가기](https://www.notion.so/s0n9/134c2492516b80fd841ac9cf7a181758?pvs=4)       |
 | 3  | 자동배포 구현, nginx 설정 | [보러가기](https://www.notion.so/s0n9/nginx-54ecf246ded74011bc7d290c68ef8690?pvs=4) |
-| 14 | 클라우드 마이크로 서버 세팅   | [보러가기](https://www.notion.so/s0n9/9ef592ef9c034f1883f467914011346e?pvs=4)       |
+| 24. 11. 08. | 클라우드 마이크로 서버 세팅   | [보러가기](https://www.notion.so/s0n9/9ef592ef9c034f1883f467914011346e?pvs=4)       |
+| 24. 11. 11. | 클라우드 비용 계획 논의   | [보러가기](https://s0n9.notion.site/feadd39d5f85403ba3af043a6af0007d?pvs=4)       |
+| 24. 11. 13. | 클라우드 유료 서버 세팅   | [보러가기](https://s0n9.notion.site/ac8c1f7159094c17919b61fd6c7dd097?pvs=4)       |
 | 22 | 모니터링 세팅           | [보러가기](https://www.notion.so/s0n9/eae887ac8c3849649ad9d0d1120130a5?pvs=4)       |
 | 39 | 핀포인트 도입           | [보러가기](https://www.notion.so/s0n9/5a1e14f717e84d5a9957a261b5550eb6?pvs=4)       |
 
