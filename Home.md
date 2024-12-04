@@ -67,7 +67,8 @@
 
 | 날짜 | 제목              | 링크                                                                            |
 |----|-----------------|-------------------------------------------------------------------------------|
-| 24. 11. 11. | 퀴즈 API 개발       | [보러가기](https://www.notion.so/s0n9/API-53d4bb60e6af47f39b37d21f484591ec?pvs=4) |
+| 24. 11. 11. | 퀴즈 API 개발(엔티티구현, 조회) | [보러가기](https://s0n9.notion.site/API-53d4bb60e6af47f39b37d21f484591ec?pvs=4) |
+| 24. 11. 13. | 퀴즈 API 개발(생성, 수정, 삭제) | [보러가기](https://s0n9.notion.site/API-db-test-code-66de19cbe45d430ab143538c63ed1ec4?pvs=4) |
 | 24. 11. 18. | 퀴즈셋 관련 API 리팩토링 | [보러가기](https://www.notion.so/s0n9/API-35c3582ab9914b39810ab73eeabd875f?pvs=4) |
 | 24. 11. 20. | 커서 페이징으로 변경     | [보러가기](https://www.notion.so/s0n9/cd0d016dc67d44579b53f5d121ece7a2?pvs=4)     |
 | 24. 11. 19. | 소켓 서버를 멀티 프로세스로 돌리기까지   | [보러가기](https://s0n9.notion.site/4ae9b06113ac4f62bdf3afa31e0140ab?pvs=4) |
