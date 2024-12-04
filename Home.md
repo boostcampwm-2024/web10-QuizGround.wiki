@@ -91,6 +91,8 @@
 | 29 | 무한 QA 테스트      | [보러가기](https://www.notion.so/s0n9/QA-bf4aa60814f248788fa1b53d6700f2fb?pvs=4) |
 | 37 | 프론트엔드 폴더 구조 개선 | [보러가기](https://www.notion.so/s0n9/569bd011dad84f03979c109f41bf5437?pvs=4)    | |
 
+<br>
+
 ## 👥 팀 문화
 
 > 우리는 이런 문화로 협업했어요!
@@ -125,6 +127,8 @@
 #### 박준우 (FE)
 
 - "좋은 코드는 팀원 모두가 이해할 수 있는 코드입니다"
+
+<br>
 
 ## 🛠 기술 스택 선정 이유
 
@@ -163,6 +167,8 @@
 | <img src="https://github.com/actions.png" width="20"> GitHub Actions                                     | • 자동화된 CI/CD<br>• 낮은 러닝 커브 | [보러가기](https://www.notion.so/s0n9/GitHub-Actions-151c2492516b8071b39af91bcf4a954e?pvs=4)       |
 
 ---
+
+<br>
 
 ## 🤗 시크릿주주 팀 소개
 
