@@ -48,7 +48,7 @@
 | 24. 11. 7. | 퀴즈셋을 위한 ERD, API 명세 만들기            | [보러가기](https://s0n9.notion.site/ERD-API-649390a849f74008ae383826c4304dc5?pvs=4) |
 | 24. 11. 11. | Redis 자료구조 설계       | [보러가기](https://www.notion.so/s0n9/Redis-340cdc14d7a34608bccbe0718aa304d5?pvs=4) |
 | 24. 11. 12. | 기존 세션 로직 Redis로 바꾸기 | [보러가기](https://www.notion.so/s0n9/Redis-5895bd740f784efba285718648cf9f76?pvs=4) |
-| 24. 11. 18. | redis 예외처리, 퀴즈셋 연동  | [보러가기](https://www.notion.so/s0n9/redis-45494bc06b47418fa0861751a8d4a892?pvs=4) |
+| 24. 11. 18. | 실제 퀴즈셋 연동  | [보러가기](https://www.notion.so/s0n9/redis-45494bc06b47418fa0861751a8d4a892?pvs=4) |
 | 24. 11. 19. | redis 구독부분 리팩토링, 예외처리  | [보러가기](https://www.notion.so/s0n9/621c15b70b594ff0ade0c205db0b0dc8) |
 | 24. 11. 20. | redis 방정리 구현        | [보러가기](https://www.notion.so/s0n9/redis-62dac92313544fa2919ae858cceb98ed?pvs=4) |
 
