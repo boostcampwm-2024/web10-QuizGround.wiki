@@ -30,7 +30,7 @@
 
 | 날짜 | 제목                      | 링크                                                                                      |
 |----|-------------------------|-----------------------------------------------------------------------------------------|
-| 1  | BE Socket.io 설정 및 게임 생성 | [보러가기](https://www.notion.so/s0n9/BE-Socket-io-445b9a32770549798bcabef3e1b3aa8f?pvs=4)  |
+| 24. 11. 04.  | Nest에서 Socket.io 설정하기 | [보러가기](https://www.notion.so/s0n9/BE-Socket-io-445b9a32770549798bcabef3e1b3aa8f?pvs=4)  |
 | 5  | 게임방 생성, 입장, 채팅 구현       | [보러가기](https://www.notion.so/s0n9/4d49152af73e43ef8b3629b149ea85f4?pvs=4)               |
 | 19 | exitRoom 전송, host 전이    | [보러가기](https://www.notion.so/s0n9/exitRoom-host-13bc2492516b808cb13bf9529767d120?pvs=4) |
 | 25 | 게임방 옵션 설정부터 게임 진행       | [보러가기](https://www.notion.so/s0n9/13dc2492516b802fbff1d9d5534a2eb8?pvs=4)               |
