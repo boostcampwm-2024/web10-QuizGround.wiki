@@ -2,6 +2,40 @@
 
 <br>
 
+## 📄 목차
+
+- [📚 개발일지](#개발일지)
+
+  - [백엔드 개발일지](#백엔드-개발일지)
+    - [게임 로직 & 소켓](#게임-로직--소켓)
+    - [Redis & DB](#redis--db)
+    - [인프라 & 배포](#인프라--배포)
+    - [API & 성능 최적화](#api--성능-최적화)
+
+  - [프론트엔드 개발일지](#프론트엔드-개발일지)
+    - [UI/UX](#uiux)
+    - [성능 최적화](#성능-최적화)
+    - [게임 로직 & 실시간 통신](#게임-로직--실시간-통신)
+    - [테스트 & 최적화](#테스트--최적화)
+
+- [👥 팀 문화](#팀-문화)
+
+  - [협업 방식](#협업-방식) 
+  - [팀원 소개](#팀원-소개)
+    - [김상혁 (BE)](#김상혁-be)
+    - [송건석 (BE)](#송건석-be)
+    - [유동훈 (BE)](#유동훈-be)
+    - [김준기 (FE)](#김준기-fe)
+    - [박준우 (FE)](#박준우-fe)
+
+- [🛠 기술 스택 선정](#기술-스택-선정)
+
+  - [Common](#common)
+  - [Frontend](#frontend)
+  - [Backend](#backend)
+  - [DevOps & Tools](#devops--tools)
+
+
 ## 📚 개발일지
 
 > 우리는 매일 개발일지를 작성하며 개인의 지식이 팀의 지식이 되도록 노력했어요!
@@ -164,7 +198,7 @@
 |----------------------------------------------------------------------------------------------------------------|------------------------------------|-----------------------------------------------------------------------------------|
 | <img src="https://nestjs.com/img/logo-small.svg" width="20"> NestJS                                            | • 공통 개발환경에서 비슷한 코드생산 <br>• 모듈화된 아키텍처 | [보러가기](https://www.notion.so/s0n9/Nest-js-5589dea76e5c4cc89a42f78040d17309?pvs=4) |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="20"> Redis       | • 다중 was 동기화 용도 <br>• 게임 서비스에서 빠른응답 | [보러가기](https://www.notion.so/s0n9/Redis-f835b112bd3448948a776f07baf8e941?pvs=4)   |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="20"> MySQL       | • 사용 경험 존재 <br>• 6주라는 짧은 개발기간 | [보러가기](https://www.notion.so/s0n9/MySQL-6a7f204dc24a4a0a934fa393229aa509?pvs=4)   |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="20"> MySQL       | • 사용경험 존재 <br>• 6주라는 짧은 개발기간 | [보러가기](https://www.notion.so/s0n9/MySQL-6a7f204dc24a4a0a934fa393229aa509?pvs=4)   |
 | <img src="https://raw.githubusercontent.com/typeorm/typeorm/master/resources/logo_big.png" width="20"> TypeORM | • 사용 경험 존재 <br>• NestJS와 높은 호환성    | [보러가기](https://www.notion.so/s0n9/TypeORM-151c2492516b800b9703f8d6cfbfceda?pvs=4) |
 
 ### DevOps & Tools
