@@ -2,8 +2,7 @@
 
 <html>
 <body>
-<!--StartFragment--><h2>📍 Redis 메모리 관리의 목표</h2>
-<hr>
+<h2>📍 Redis 메모리 관리의 목표</h2>
 <h3>우리의 프로젝트 목표</h3>
 <ul>
 <li>한 게임방에서 200명이 원활히 플레이 하는 것!</li>
@@ -19,11 +18,9 @@ redis의 메모리 사용량이 꾸준히 증가하여 원활한 게임이 어�
 <li>이 작업으로 인해 기존 코드가 변경되면 안된다.</li>
 </ul>
 <h2>⏰ Redis 메모리 관리 Version 1 - <code>TTL</code></h2>
-<hr>
 <h3>매 10분마다 TTL이 없는 키들을 검사하고 TTL 설정</h3>
-<pre><code class="language-tsx">/**
-* 매 10분마다 TTL이 없는 키들을 검사하고 TTL 설정
-*/
+
+```typescript
 @Cron(CronExpression.EVERY_MINUTE)
 async manageTTL(): Promise&lt;void&gt; {
    try {
@@ -40,7 +37,7 @@ async manageTTL(): Promise&lt;void&gt; {
        this.logger.error('TTL 관리 실패', error?.message);
    }
 }
-</code></pre>
+```
 <p><img src="https://blog.kakaocdn.net/dn/djK3aU/btsKQwlFG0p/fHA6d62SRf7n3qBda9iPg1/img.png" alt="적용 후 redis data에 ttl이 적용된 모습"></p>
 <p>적용 후 redis data에 ttl이 적용된 모습</p>
 <h3>redis 메모리 관리 작업 때문에 redis 쓰기, 조회에 영향이 덜 가도록 수정</h3>
@@ -61,7 +58,9 @@ async manageTTL(): Promise&lt;void&gt; {
 </li>
 <li>
 <p>코드</p>
-<pre><code class="language-tsx">@Cron(CronExpression.EVERY_MINUTE)
+
+```typescript
+@Cron(CronExpression.EVERY_MINUTE)
 async manageTTL(): Promise&lt;void&gt; {
   try {
     // SCAN으로 활성 방 목록을 배치로 처리
@@ -88,37 +87,36 @@ async manageTTL(): Promise&lt;void&gt; {
 }
 
 /**
-   * 배치 단위로 TTL 설정
-   * Pipeline 사용으로 네트워크 요청 최소화
-   */
-  private async processBatch(rooms: string[]): Promise&lt;void&gt; {
-    const pipeline = this.redis.pipeline();
+ * 배치 단위로 TTL 설정
+ * Pipeline 사용으로 네트워크 요청 최소화
+ */
+private async processBatch(rooms: string[]): Promise&lt;void&gt; 
+  const pipeline = this.redis.pipeline();
 
-    for (const roomKey of rooms) {
-      const roomId = roomKey.split(':')[1];
-      if (!roomId) {
-        continue;
-      }
-
-      // 방 관련 기본 키들
-      const baseKeys = [
-        REDIS_KEY.ROOM(roomId),
-        REDIS_KEY.ROOM_PLAYERS(roomId),
-        REDIS_KEY.ROOM_LEADERBOARD(roomId),
-        REDIS_KEY.ROOM_CURRENT_QUIZ(roomId)
-      ];
-
-      // TTL 설정을 파이프라인에 추가
-      for (const key of baseKeys) {
-        pipeline.expire(key, this.TTL.ROOM);
-      }
+  for (const roomKey of rooms) {
+    const roomId = roomKey.split(':')[1];
+    if (!roomId) {
+      continue;
     }
 
-    // 파이프라인 실행
-    await pipeline.exec();
+    // 방 관련 기본 키들
+    const baseKeys = [
+      REDIS_KEY.ROOM(roomId),
+      REDIS_KEY.ROOM_PLAYERS(roomId),
+      REDIS_KEY.ROOM_LEADERBOARD(roomId),
+      REDIS_KEY.ROOM_CURRENT_QUIZ(roomId)
+    ];
+
+    // TTL 설정을 파이프라인에 추가
+    for (const key of baseKeys) {
+      pipeline.expire(key, this.TTL.ROOM);
+    }
   }
 
-</code></pre>
+  // 파이프라인 실행
+  await pipeline.exec();
+}
+```
 </li>
 </ul>
 </li>
@@ -139,7 +137,6 @@ Blocking | 모든 데이터를 가져올 때까지 block | 1ms마다 체크하�
 
 
 <h2><strong>🚀 Redis 메모리 관리 Version 2 -</strong> <code>lastActivityAt</code></h2>
-<hr>
 <ul>
 <li>
 <p>TTL 방식의 문제점</p>
@@ -156,17 +153,20 @@ Blocking | 모든 데이터를 가져올 때까지 block | 1ms마다 체크하�
 </li>
 <li>
 <p>설계</p>
-<pre><code class="language-mermaid">flowchart TD
-    A[플레이어 퇴장] --&gt;|마지막 플레이어| B[방 정리 이벤트 발생]
-    C[방 비활성화] --&gt;|30분 경과| B
-    B --&gt; D{Redis Pub/Sub}
-    D --&gt; E[방 데이터 삭제]
-    D --&gt; F[플레이어 데이터 삭제]
-    D --&gt; G[퀴즈 데이터 삭제]
-    E --&gt; H[정리 완료]
-    F --&gt; H
-    G --&gt; H
-</code></pre>
+
+```mermaid
+   flowchart TD
+    A[플레이어 퇴장] -->|마지막 플레이어| B[방 정리 이벤트 발생]
+    C[방 비활성화] -->|30분 경과| B
+    B --> D{Redis Pub/Sub}
+    D --> E[방 데이터 삭제]
+    D --> F[플레이어 데이터 삭제]
+    D --> G[퀴즈 데이터 삭제]
+    E --> H[정리 완료]
+    F --> H
+    G --> H
+```
+
 <ul>
 <li>이를 위해서 모든 활동이 발생할 때마다, 방의 활동 시간 업데이트를 하는 것으로 결정</li>
 </ul>
@@ -179,7 +179,6 @@ Blocking | 모든 데이터를 가져올 때까지 block | 1ms마다 체크하�
 </li>
 </ul>
 <h2>🎯 <code>인터셉터</code> 를 통해 서비스 코드를 순수 비즈니스 로직으로 유지하기</h2>
-<hr>
 <ul>
 <li>
 <p><code>인터셉터</code> 의미</p>
@@ -190,7 +189,8 @@ Blocking | 모든 데이터를 가져올 때까지 block | 1ms마다 체크하�
 </li>
 <li>
 <p>인터셉터를 선택한 이유</p>
-![image](https://github.com/user-attachments/assets/a75fa075-a928-4786-b6b3-fc994101d95e)
+
+![image](https://github.com/user-attachments/assets/f0a5642b-3af3-44d3-bdaf-53f3f972c128)
 <ul>
 <li>response를 조정할 수 있어서 향후 확장성 부분에서 인터셉터를 선택</li>
 <li>향후 기획적 요구사항이 추가되더라도 유연하게 대응하기 쉬울것이라고 생각</li>
@@ -202,12 +202,14 @@ Blocking | 모든 데이터를 가져올 때까지 block | 1ms마다 체크하�
 <li>게이트웨이에 Interceptor를 달아주면,
 모든 메소드가 실행될 때마다 인터셉터가 실행되고,
 기존 코드는 순수한 비즈니스 코드만 남게 되고,
-핵심 비즈니스 로직이 아닌 **<code>방 활성화 시간 갱신</code>**은 인터셉터에서 진행한다</li>
+핵심 비즈니스 로직이 아닌 방 활성화 시간 갱신 은 인터셉터에서 진행한다</li>
 </ul>
 </li>
 <li>
 <p>구현 코드</p>
-<pre><code class="language-tsx">@UseInterceptors(SocketEventLoggerInterceptor) //기존코드에서 단 1줄 추가
+
+```typescript
+//기존코드에서 단 1줄 추가
 @UseInterceptors(GameActivityInterceptor)
 @UseFilters(new WsExceptionFilter())
 @WebSocketGateway({
@@ -217,8 +219,11 @@ Blocking | 모든 데이터를 가져올 때까지 block | 1ms마다 체크하�
   namespace: '/game'
 })
 export class GameGateway {
-</code></pre>
-<pre><code class="language-tsx">// 인터셉터
+  ...
+}
+```
+```typescript
+// 인터셉터
 // 활동 시간 업데이트는 비즈니스 로직과 분리
 import { CallHandler, ExecutionContext, Injectable, Logger, NestInterceptor } from '@nestjs/common';
 import { of } from 'rxjs';
@@ -247,8 +252,7 @@ export class GameActivityInterceptor implements NestInterceptor {
     return of(result);
   }
 }
-
-</code></pre>
+```
 </li>
 </ul>
 <h3>lastActivityAt 의 단점</h3>
@@ -262,7 +266,6 @@ export class GameActivityInterceptor implements NestInterceptor {
 </li>
 </ul>
 <h2>⭐️ 결과</h2>
-<hr>
 <ol>
 <li>한 기능을 만드는것에도 방법이 여러가지이다.</li>
 <li>기존 코드를 수정하지 않고 성능이 좋은 방법을 선택하자라는 원칙을 배웠다.</li>
