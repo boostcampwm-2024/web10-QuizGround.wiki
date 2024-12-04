@@ -35,8 +35,10 @@
 | 24. 11. 6. | 다중 서버 관련 게임방 진행 논의    | [보러가기](https://s0n9.notion.site/24f22bf51ee544119269be8d5e1e4003?pvs=4) |
 | 19 | exitRoom 전송, host 전이    | [보러가기](https://www.notion.so/s0n9/exitRoom-host-13bc2492516b808cb13bf9529767d120?pvs=4) |
 | 25 | 게임방 옵션 설정부터 게임 진행       | [보러가기](https://www.notion.so/s0n9/13dc2492516b802fbff1d9d5534a2eb8?pvs=4)               |
-| 35 | 서바이벌 모드 구현              | [보러가기](https://www.notion.so/s0n9/b1717e90741f459eb4c37592b85005e6?pvs=4)               |
+| 24. 11. 14. | 퀴즈 진행 마무리 및 ioredis-mock 통한 테스트        | [보러가기](https://s0n9.notion.site/ioredis-mock-dfe9be8ff56044e98c694206cc3c3017?pvs=4)               |
+| 24. 11. 25. | 서바이벌 모드 구현              | [보러가기](https://www.notion.so/s0n9/b1717e90741f459eb4c37592b85005e6?pvs=4)               |
 | 40 | 재접속 구현                  | [보러가기](https://www.notion.so/s0n9/149c2492516b800c8315cfc71fba8b64?pvs=4)               |
+| 24. 12. 3. | 서바이벌 디버깅              | [보러가기](https://s0n9.notion.site/9312d2cee9b14360bd949a2b4c41c55d?pvs=4)               |
 
 #### Redis & DB
 
@@ -58,7 +60,7 @@
 | 24. 11. 08. | 클라우드 마이크로 서버 세팅   | [보러가기](https://www.notion.so/s0n9/9ef592ef9c034f1883f467914011346e?pvs=4)       |
 | 24. 11. 11. | 클라우드 비용 계획 논의   | [보러가기](https://s0n9.notion.site/feadd39d5f85403ba3af043a6af0007d?pvs=4)       |
 | 24. 11. 13. | 클라우드 유료 서버 세팅   | [보러가기](https://s0n9.notion.site/ac8c1f7159094c17919b61fd6c7dd097?pvs=4)       |
-| 22 | 모니터링 세팅           | [보러가기](https://www.notion.so/s0n9/eae887ac8c3849649ad9d0d1120130a5?pvs=4)       |
+| 24. 11. 13 | 모니터링 세팅 계획          | [보러가기](https://www.notion.so/s0n9/eae887ac8c3849649ad9d0d1120130a5?pvs=4)       |
 | 39 | 핀포인트 도입           | [보러가기](https://www.notion.so/s0n9/5a1e14f717e84d5a9957a261b5550eb6?pvs=4)       |
 
 #### API & 성능 최적화
@@ -66,10 +68,12 @@
 | 날짜 | 제목              | 링크                                                                            |
 |----|-----------------|-------------------------------------------------------------------------------|
 | 17 | 퀴즈 API 개발       | [보러가기](https://www.notion.so/s0n9/API-53d4bb60e6af47f39b37d21f484591ec?pvs=4) |
-| 27 | 퀴즈셋 관련 API 리팩토링 | [보러가기](https://www.notion.so/s0n9/API-35c3582ab9914b39810ab73eeabd875f?pvs=4) |
-| 32 | 커서 페이징으로 변경     | [보러가기](https://www.notion.so/s0n9/cd0d016dc67d44579b53f5d121ece7a2?pvs=4)     |
-| 36 | 멀티 프로세스 버그 수정   | [보러가기](https://www.notion.so/s0n9/fix-3716a919cc2548e2aa763425af2feef8?pvs=4) |
-| 41 | 백엔드 성능 최적화 계획   | [보러가기](https://www.notion.so/s0n9/7dec035ba92b44498c71c6ee7b372d11?pvs=4)     |
+| 24. 11. 18. | 퀴즈셋 관련 API 리팩토링 | [보러가기](https://www.notion.so/s0n9/API-35c3582ab9914b39810ab73eeabd875f?pvs=4) |
+| 24. 11. 20. | 커서 페이징으로 변경     | [보러가기](https://www.notion.so/s0n9/cd0d016dc67d44579b53f5d121ece7a2?pvs=4)     |
+| 24. 11. 19. | 소켓 서버를 멀티 프로세스로 돌리기까지   | [보러가기](https://s0n9.notion.site/4ae9b06113ac4f62bdf3afa31e0140ab?pvs=4) |
+| 24. 11. 21. | 멀티 프로세스 버그 수정   | [보러가기](https://www.notion.so/s0n9/fix-3716a919cc2548e2aa763425af2feef8?pvs=4) |
+| 24. 11. 25. | Socket.io 부하테스트하기까지 험난한 과정   | [보러가기](https://s0n9.notion.site/Socket-io-7dec035ba92b44498c71c6ee7b372d11?pvs=4)     |
+| 24. 12. 02. | 멀티 프로세스 추가 부하테스트   | [보러가기](https://s0n9.notion.site/ffd4a3b200034d15a0146874bcccd06b?pvs=4)     |
 | 49 | 부하테스트를 통한 성능개선  | [보러가기](https://www.notion.so/s0n9/1b3254ba0155499ba472714e5cb017e8?pvs=4)     |
 
 ### <img src="https://i.ibb.co/31t2ky0/image.png" width=20> 프론트엔드 개발일지
