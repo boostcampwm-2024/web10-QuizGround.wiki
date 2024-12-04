@@ -63,6 +63,7 @@
 | 24. 11. 13. | 클라우드 유료 서버 세팅   | [보러가기](https://s0n9.notion.site/ac8c1f7159094c17919b61fd6c7dd097?pvs=4)       |
 | 24. 11. 13 | 모니터링 세팅 계획          | [보러가기](https://www.notion.so/s0n9/eae887ac8c3849649ad9d0d1120130a5?pvs=4)       |
 | 24. 11. 25. | 핀포인트 도입           | [보러가기](https://www.notion.so/s0n9/5a1e14f717e84d5a9957a261b5550eb6?pvs=4)       |
+| 24. 11. 26. | 로그기반 모니터링 구현        | [보러가기](https://www.notion.so/s0n9/e06f9bceb4cb40838bfa58127f1586e9)       |
 
 #### API & 성능 최적화
 
