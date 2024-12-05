@@ -23,13 +23,11 @@
 </ul>
 <h2>🎨 <strong>Canvas vs SVG</strong></h2>
 <p><strong>화면 크기 및 픽셀 수에 따른 렌더링 시간(rendering time)</strong></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/b1fdeab0-8c26-41ba-9527-faf1651d263b/b21c68d6-c0cf-49d4-8da5-cb56b906ea7b/image.png" alt="- canvas 요소의 성능은 화면이 작거나, 픽셀 수가 많을 경우(&gt;10k)에 좋습니다."></p>
+<img src="https://github.com/user-attachments/assets/8083fd13-99d4-4119-b650-19c3e50ed211" width="45%" height="50%"/>
+<img src="https://github.com/user-attachments/assets/b5762f8f-eaff-461d-be59-023ae39d6836" width="45%" height="50%"/>
 <ul>
-<li>canvas 요소의 성능은 화면이 작거나, 픽셀 수가 많을 경우(&gt;10k)에 좋습니다.</li>
-</ul>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/b1fdeab0-8c26-41ba-9527-faf1651d263b/f3829191-d196-4041-b736-b1c9ec6c6efe/image.png" alt="- svg 요소의 성능은 화면이 크거나, 픽셀 수가 적을 경우(&lt;10k)에 좋습니다."></p>
-<ul>
-<li>svg 요소의 성능은 화면이 크거나, 픽셀 수가 적을 경우(&lt;10k)에 좋습니다.</li>
+  <li>canvas 요소의 성능은 화면이 작거나, 픽셀 수가 많을 경우(&gt;10k)에 좋습니다.</li>
+  <li>svg 요소의 성능은 화면이 크거나, 픽셀 수가 적을 경우(&lt;10k)에 좋습니다.</li>
 </ul>
 
 
@@ -135,6 +133,9 @@ Canvas | SVG
   }, [showEffect, effectData]);
 </code></pre>
 <h3>⛄ 성능 개선 결과 ( 100명 참여 시 )</h3>
+
+<img src="https://github.com/user-attachments/assets/b5762f8f-eaff-461d-be59-023ae39d6836" width="45%" height="50%"/>
+
 
 <p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/b1fdeab0-8c26-41ba-9527-faf1651d263b/fc95ccea-67ed-4d0b-82e1-c1122461bf86/new(svg%EC%84%B1%EB%8A%A5%EC%B8%A1%EC%A0%95_%EC%9A%94%EC%95%BD).jpg" alt="SVG 테스트 결과"></p>
 <p>SVG 테스트 결과</p>
