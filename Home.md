@@ -177,7 +177,7 @@
 | 🐻 Zustand                                                                                               | • 가벼운 상태관리<br>• 직관적인 API     | [보러가기](https://www.notion.so/s0n9/Zustand-9c049099398e46b7aa87979ee1979b70?pvs=4)     |
 | 🎨 TailwindCSS                                                                                           | • 빠른 UI 개발<br>• 작은 번들 사이즈    | [보러가기](https://www.notion.so/s0n9/Tailwind-6dd9fccbff3945c2aa5bb7c4b782fd33?pvs=4)    |
 | <img src="https://mswjs.io/icon.svg" width="20"> MSW                                                     | • 독립적인 개발 환경<br>• API 모킹     | [보러가기](https://www.notion.so/s0n9/msw-9145d2f734a54c40981e9e48bd5d07b5?pvs=4)         |
-| 🔄 React Query                                                                                           | • 서버 상태 관리<br>• 효율적인 캐싱      | [보러가기](https://www.notion.so/s0n9/react-query-151c2492516b8003bdf7d62911646fa6?pvs=4) |
+| 🔄 TanStack-query                                                                                           | • 서버 상태 관리<br>• 효율적인 캐싱      | [보러가기](https://www.notion.so/s0n9/react-query-151c2492516b8003bdf7d62911646fa6?pvs=4) |
 
 ### Backend
 
