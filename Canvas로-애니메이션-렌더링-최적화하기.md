@@ -41,7 +41,7 @@ Canvas | SVG
 
 <h3>1. <strong>픽셀 기반 렌더링 (Raster Rendering)</strong></h3>
 <ul>
-<li>Canvas는 **픽셀 기반 (Raster-based)**으로 동작한다.
+<li>Canvas는 <strong>픽셀 기반 (Raster-based)</strong>으로 동작한다.
 캔버스 자체는 HTML 문서 내에서 하나의 <code>&lt;canvas&gt;</code> 요소로 처리되며, 이 요소 안에 그려진 모든 그래픽 요소는 <strong>개별적인 DOM 노드로 관리되지 않는다</strong>.
 대신, Canvas는 단일 그래픽 객체로 렌더링하여 <strong>GPU가 픽셀 단위로 작업</strong>을 수행할 수 있게 한다.</li>
 <li>픽셀 단위의 작업이기 때문에, 한 번 그린 요소는 다시 캔버스를 지우지 않는 한 그대로 유지된다.
