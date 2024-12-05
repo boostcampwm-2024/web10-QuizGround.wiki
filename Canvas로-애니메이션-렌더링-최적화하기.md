@@ -134,42 +134,39 @@ Canvas | SVG
 </code></pre>
 <h3>⛄ 성능 개선 결과 ( 100명 참여 시 )</h3>
 
-<img src="https://github.com/user-attachments/assets/b5762f8f-eaff-461d-be59-023ae39d6836" width="45%" height="50%"/>
+
+<strong>SVG 테스트 결과<strong>
 
 
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/b1fdeab0-8c26-41ba-9527-faf1651d263b/fc95ccea-67ed-4d0b-82e1-c1122461bf86/new(svg%EC%84%B1%EB%8A%A5%EC%B8%A1%EC%A0%95_%EC%9A%94%EC%95%BD).jpg" alt="SVG 테스트 결과"></p>
-<p>SVG 테스트 결과</p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/b1fdeab0-8c26-41ba-9527-faf1651d263b/bccd940b-f9cd-4c75-87a3-8adc9d026b41/new(canvas%EC%84%B1%EB%8A%A5%EC%B8%A1%EC%A0%95_%EC%9A%94%EC%95%BD).jpg" alt="Canvas 테스트 결과"></p>
-<p>Canvas 테스트 결과</p>
-<h3>프레임 비교</h3>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/b1fdeab0-8c26-41ba-9527-faf1651d263b/b73d9387-b51d-4bbe-9e0e-7f02e366a013/svg%ED%94%84%EB%A0%88%EC%9E%84.jpg" alt="SVG 렌더링 (90~120)"></p>
-<p>SVG 렌더링 (90~120)</p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/b1fdeab0-8c26-41ba-9527-faf1651d263b/9928e931-bbea-4ac7-b97f-287b35eca210/canvas%ED%94%84%EB%A0%88%EC%9E%84.jpg" alt="Canvas 렌더링 (45~50)"></p>
-<p>Canvas 렌더링 (45~50)</p>
-<ul>
-<li><strong>Canvas</strong>는 <strong>SVG보다 약 20% 적은 메모리</strong>를 사용</li>
-<li><strong>FPS (초당 프레임)</strong>
-<ul>
-<li>FPS는 화면이 초당 몇 번 업데이트되는지를 나타내는 지표</li>
-<li>Canvas의 FPS(45~50)는 안정적이고 일관된 프레임 속도를 제공하여 <strong>체감 성능이 훨씬 더 쾌적함</strong>
-반면, SVG는 FPS(90~120)는 높아도 <strong>불규칙한 프레임과 과도한 오버헤드로 인해 버벅임이 발생</strong></li>
-</ul>
-</li>
-</ul>
-<h3>비교 화면</h3>
+<img src="https://github.com/user-attachments/assets/c22c68f3-9d05-4098-8875-10ead0eceacf" width="35%" height="35%"/>
+<img src="https://github.com/user-attachments/assets/e12db8db-b830-4a8a-9a07-6601c3d7ec73" width="35%" height="35%"/>
 
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/b1fdeab0-8c26-41ba-9527-faf1651d263b/c211afaa-9674-4f70-a133-7e95d033856a/svg%EB%A0%8C%EB%8D%94%EB%A7%81%ED%99%94%EB%A9%B4.gif" alt="SVG 렌더링 화면"></p>
-<p>SVG 렌더링 화면</p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/b1fdeab0-8c26-41ba-9527-faf1651d263b/6ac9ac2a-3673-4acd-a1b7-b2e2be925f99/canvas%EB%A0%8C%EB%8D%94%EB%A7%81%ED%99%94%EB%A9%B4.gif" alt="Canvas 렌더링 화면"></p>
-<p>Canvas 렌더링 화면</p>
-<ul>
-<li><strong>Canvas 에 비해 SVG 는 채팅창 로드 속도와 캐릭터 움직임,  애니메이션이 버벅임</strong></li>
-</ul>
+<strong>Canvas 테스트 결과<strong>
+
+<img src="https://github.com/user-attachments/assets/5dacf6f1-fab2-4a30-99e7-35ac0e3742db" width="35%" height="35%"/>
+<img src="https://github.com/user-attachments/assets/17f080c5-d2dc-4c18-a8af-055efe96288c" width="35%" height="35%"/>
+
+- <strong>Canvas 에 비해 SVG 는 렌더링 소요시간이 크고 GPU 활용 측면에서도 부족함</strong>
+---
+<h2>비교 화면</h2>
+
+<strong>Canvas 렌더링 방식<strong>
+
+<img src="https://github.com/user-attachments/assets/37a1a2b6-6fd9-49b3-a027-bcf67f01f995" width="50%" height="50%"/>
+
+<strong>SVG 렌더링 방식<strong>
+
+
+<img src="https://github.com/user-attachments/assets/7824c679-f366-4384-a877-77a7b996fe93" width="50%" height="50%"/>
+
+
+- <strong>Canvas 에 비해 SVG 는 채팅창 로드 속도와 캐릭터 움직임,  애니메이션이 버벅임</strong>
+---
 <h2>⭐️ 결론</h2>
 
 <h3>요약</h3>
 <ul>
-<li>기존 svg 렌더링 방식을 canvas로 렌더링하도록 변경하여 성능을 개선함.</li>
+<li>기존 svg 렌더링 방식을 canvas 렌더링 방식으로도록 변경하여 성능을 개선함.</li>
 </ul>
 <h3>레퍼런스</h3>
 <p><a href="https://developer.mozilla.org/ko/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas">캔버스 최적화 - Web API | MDN</a></p>
