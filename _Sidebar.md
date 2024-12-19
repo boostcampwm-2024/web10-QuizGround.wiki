@@ -38,3 +38,4 @@
 ### 📄 기타 공유 문서
 
 - [github cli 를 이용한 백로그용 issue 생성하기](https://mini-96.tistory.com/725)
+- [full text search를 이용한 퀴즈검색 50% 성능개선](https://github.com/boostcampwm-2024/web10-QuizGround/wiki/Full-Text-Search%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%80%B4%EC%A6%88%EA%B2%80%EC%83%89-50%25-%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0)
