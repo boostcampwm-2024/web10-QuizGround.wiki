@@ -70,6 +70,7 @@
 | 24. 11. 25. | Socket.io 부하테스트하기까지 험난한 과정   | [보러가기](https://s0n9.notion.site/Socket-io-7dec035ba92b44498c71c6ee7b372d11?pvs=4)     |
 | 24. 12. 02. | 멀티 프로세스 추가 부하테스트   | [보러가기](https://s0n9.notion.site/ffd4a3b200034d15a0146874bcccd06b?pvs=4)     |
 | 24. 12. 03. | 부하테스트를 통한 성능 개선  | [보러가기](https://www.notion.so/s0n9/1b3254ba0155499ba472714e5cb017e8?pvs=4)     |
+| 24. 12. 20. | Full Text Search를 이용한 퀴즈검색 50% 성능개선  | [보러가기](https://github.com/boostcampwm-2024/web10-QuizGround/wiki/Full-Text-Search%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%80%B4%EC%A6%88%EA%B2%80%EC%83%89-50%25-%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0)     |
 
 ### <img src="https://i.ibb.co/31t2ky0/image.png" width=20> 프론트엔드 개발일지
 
